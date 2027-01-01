@@ -21,7 +21,7 @@
 <rect x="430" y="351" width="21" height="13" rx="3" fill="#f0732d" opacity="0.85"/>
 <text x="30" y="68" font-size="12.5px" fill="#8b949e"><tspan fill="#f0732d">$</tspan> gh pr list --merged --author @me</text>
 <text x="30" y="98" font-size="12.5px" fill="#e6edf3">steipete/CodexBar</text>
-<text x="406" y="98" font-size="12.5px" fill="#8b949e" text-anchor="end">23k+ ★</text>
+<text x="406" y="98" font-size="12.5px" fill="#8b949e" text-anchor="end">24k+ ★</text>
 <text x="740" y="98" font-size="12.5px" fill="#f0732d" font-weight="bold">14</text>
 <text x="30" y="122" font-size="12.5px" fill="#e6edf3">openenv/OpenEnv</text>
 <text x="406" y="122" font-size="12.5px" fill="#8b949e" text-anchor="end">3k+ ★</text>
@@ -42,7 +42,7 @@
 <text x="406" y="242" font-size="12.5px" fill="#8b949e" text-anchor="end">10 ★</text>
 <text x="504" y="242" font-size="12.5px" fill="#f0732d" font-weight="bold">3</text>
 <text x="30" y="266" font-size="12.5px" fill="#e6edf3">future-agi/future-agi</text>
-<text x="406" y="266" font-size="12.5px" fill="#8b949e" text-anchor="end">8.3k+ ★</text>
+<text x="406" y="266" font-size="12.5px" fill="#8b949e" text-anchor="end">8.5k+ ★</text>
 <text x="461" y="266" font-size="12.5px" fill="#f0732d" font-weight="bold">1</text>
 <text x="30" y="290" font-size="12.5px" fill="#e6edf3">modelcontextprotocol/conformance</text>
 <text x="406" y="290" font-size="12.5px" fill="#8b949e" text-anchor="end">165 ★</text>
